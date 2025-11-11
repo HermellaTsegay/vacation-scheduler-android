@@ -1,28 +1,56 @@
-<strong> **DO NOT DISTRIBUTE OR PUBLICLY POST SOLUTIONS TO THESE LABS. MAKE ALL FORKS OF THIS REPOSITORY WITH SOLUTION CODE PRIVATE. PLEASE REFER TO THE STUDENT CODE OF CONDUCT AND ETHICAL EXPECTATIONS FOR COLLEGE OF INFORMATION TECHNOLOGY STUDENTS FOR SPECIFICS. ** </strong>
+# Vacation Scheduler 🏖
 
-# WESTERN GOVERNORS UNIVERSITY 
-## D308 – MOBILE APPLICATION DEVELOPMENT (ANDROID)
-Welcome to Mobile Application Development (Android)! This is an opportunity for students to create page layouts with clean navigation, design mobile application infrastructure and user interfaces, develop secure database-backed mobile applications in an object-oriented language, document solutions for application requirements with storyboards and emulators, articulate challenges in the development process, and describe alternatives methods in overcoming mobile application development problems. 
+Vacation Scheduler is a mobile app I built to make vacation planning simple, organized, and stress-free.  
+It allows users to create personalized trip schedules, store details like activities and locations, and manage their entire vacation plan in one place.
 
-FOR SPECIFIC TASK INSTRUCTIONS AND REQUIREMENTS FOR THIS ASSESSMENT, PLEASE REFER TO THE COURSE PAGE.
-## BASIC INSTRUCTIONS
-For this assessment, you have an opportunity to test your competency as a mobile application developer. Your understanding of mobile application structure and design will help you to develop applications to meet customer requirements. This task will allow you to demonstrate your ability to apply the skills learned in the course.
+---
 
-## SUPPLEMENTAL RESOURCES 
-1.	How to clone a project to Android Studio using Git?
+## Key Features
+- Plan and organize vacation itineraries
+- Add, edit, and delete activities or destinations
+- Store trip data locally with **Room Database**
+- Modern Material Design-inspired UI
+- Works completely offline after setup
 
-> Ensure that Android Studio and Git are installed on your system.  New Project, Get from VCS button or the File/New/Project from Version Control. This will open a window  with a prompt to clone the project. Save it in a safe location for the directory and press clone. IntelliJ will prompt you for your credentials. Enter in your WGU Credentials and the project will be cloned onto your local machine.
+---
 
-2. How to create a branch and start Development?
+##  Tech Stack
+- **Language:** Kotlin
+- **Frameworks:** Android Jetpack (ViewModel, LiveData, Room)
+- **UI:** Material Components
+- **Build Tool:** Gradle (Kotlin DSL)
+- **Minimum SDK:** 26
 
-- GitLab method
-> Press the '+' button located near your branch name. In the dropdown list, press the 'New branch' button. This will allow you to create a name for your branch. Once the branch has been named, you can select 'Create Branch' to push the branch to your repository.
+---
 
-- Android Studio method
-> In Android Studio, Go to the 'Git' button on the top toolbar. Select the new branch option and create a name for the branch. Make sure checkout branch is selected and press create. You can now add a commit message and push the new branch to the local repo.
+## How It Works
+When users open the app, they can:
+1. Create a new trip.
+2. Add trip details like location, date, and activities.
+3. Save trips locally for easy offline access.
 
-## SUPPORT
-If you need additional support, please navigate to the course page and reach out to your course instructor.
-## FUTURE USE
-Take this opportunity to create or add to a simple resume portfolio to highlight and showcase your work for future use in career search, experience, and education!
+The app’s clean architecture ensures smooth performance and maintainability.
+
+---
+
+## Running the App
+1. Open the project in **Android Studio** (Giraffe or newer).
+2. Allow Gradle to sync automatically.
+3. Connect an emulator or Android device (API 26+).
+4. Click **Run ▶️** to build and launch the app.
+
+---
+
+## Project Overview
+- `app/src/main/java` → Kotlin source code
+- `app/src/main/res` → Layouts, drawables, and strings
+- `app/build.gradle.kts` → Module build configuration
+- `build.gradle.kts` → Root project configuration
+
+---
+
+## Developed by
+**Hermela Tsegay**  
+Android Developer | UI/UX Enthusiast
+
 
