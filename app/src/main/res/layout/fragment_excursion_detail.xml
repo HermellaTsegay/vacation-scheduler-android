@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="16dp">
+
+        <EditText
+            android:id="@+id/etTitle"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:hint="Excursion Title" />
+
+        <EditText
+            android:id="@+id/etDate"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:hint="Excursion Date (MM/dd/yyyy)"
+            android:inputType="date" />
+
+        <LinearLayout
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:gravity="end"
+            android:paddingTop="12dp">
+
+            <Button
+                android:id="@+id/btnDelete"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Delete" />
+
+            <Space android:layout_width="12dp" android:layout_height="0dp" />
+
+            <Button
+                android:id="@+id/btnSave"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Save" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnSetAlert"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Set Alert"
+            android:layout_marginTop="8dp" />
+    </LinearLayout>
+</ScrollView>
